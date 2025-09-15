@@ -16,3 +16,59 @@
 .list-li img{
     width:190px;
 }
+ body{ background-color: rgb(58, 60, 60);
+   
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+ }
+ /* make the page fill the viewport and remove default margin */
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+/* full-page responsive background image */
+body {
+  background-image: url("2726906.jpg"); /* <- change this */
+  background-size: cover;       /* always fill the screen */
+  background-position: center;  /* keep subject centered */
+  background-repeat: no-repeat; /* no tiling */
+  /* optional: keep image fixed while scrolling */
+  /* background-attachment: fixed; */
+}
+#book-list li {
+  list-style:none;
+  padding:12px;
+  border-radius:10px;
+  box-shadow:0 0 0 rgba(0,0,0,0);
+  transition: transform .2s, box-shadow .2s;
+}
+#book-list li:hover {
+  transform: translateY(-4%) scale(1.02);
+  box-shadow:0 10px 24px rgba(0,0,0,.15);
+}
+
+/* optional: image zoom inside the card */
+#book-list li img {
+  display:block;
+  transition: transform .2s;
+}
+#book-list li:hover img {
+  transform: scale(2.03);
+}
+/* keep either one — both fine now that li has class */
+#book-list li img { width: 190px; height: auto; display: block; }
+#book-list {
+  margin-top: 120px; /* increase/decrease to taste */
+}
+h1{
+    text-align: center;
+    margin-top: 200px;
+    font-size: 50px;
+    text-shadow: 2px 2px 4px #000000;
+    
+}
+
+
